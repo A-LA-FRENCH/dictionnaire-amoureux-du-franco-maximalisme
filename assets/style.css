@@ -1,0 +1,417 @@
+/* Dictionnaire amoureux du Franco-maximalisme
+   Direction : la plaque de rue émaillée parisienne (bleu, filet blanc, cadre vert)
+   pour la signalétique ; Spectral, de la fonderie parisienne Production Type,
+   pour la lecture. */
+
+:root {
+  --bleu: #1f3c73;        /* émail des plaques de rue */
+  --bleu-profond: #152b55;
+  --vert: #2f6b52;        /* cadre des plaques */
+  --email: #fbfcfa;       /* blanc émaillé */
+  --rouge: #c8102e;       /* cocarde, réservé aux liens et au « Non. » */
+  --encre: #17213a;
+  --papier: #f1f3f6;      /* page, blanc légèrement bleuté */
+  --gris: #5b6478;
+  --filet: #d5dae3;
+  --surface: #ffffff;
+  --focus: #c8102e;
+  --trait: #1f3c73;
+
+  --serif: "Spectral", "Iowan Old Style", Georgia, serif;
+  --plaque: "Barlow Condensed", "Arial Narrow", sans-serif;
+
+  --mesure: 66ch;
+  color-scheme: light;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --encre: #e8ecf4;
+    --papier: #0e1a33;
+    --gris: #a3adc2;
+    --filet: #26355a;
+    --surface: #13224a;
+    --rouge: #ff5a6e;
+    --focus: #ff5a6e;
+    --trait: #6f8fd0;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --trait: #6f8fd0;
+  --encre: #e8ecf4;
+  --papier: #0e1a33;
+  --gris: #a3adc2;
+  --filet: #26355a;
+  --surface: #13224a;
+  --rouge: #ff5a6e;
+  --focus: #ff5a6e;
+  color-scheme: dark;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; scroll-padding-top: var(--barre, 10rem); }
+
+body {
+  margin: 0;
+  background: var(--papier);
+  color: var(--encre);
+  font-family: var(--serif);
+  font-size: 1.125rem;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  font-kerning: normal;
+  hanging-punctuation: first;
+}
+
+a { color: inherit; text-decoration-color: var(--rouge); text-underline-offset: .18em; text-decoration-thickness: 1px; }
+a:hover { color: var(--rouge); }
+
+:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; border-radius: 4px; }
+
+.visually-hidden {
+  position: absolute; width: 1px; height: 1px; overflow: hidden;
+  clip: rect(0 0 0 0); white-space: nowrap;
+}
+
+.skip {
+  position: absolute; left: 1rem; top: -4rem; z-index: 50;
+  background: var(--bleu); color: #fff; padding: .5rem 1rem; border-radius: 6px;
+}
+.skip:focus { top: 1rem; }
+
+/* ——— La plaque ——— */
+
+.plaque {
+  position: relative;
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background:
+    linear-gradient(165deg, rgba(255,255,255,.16), rgba(255,255,255,0) 38%),
+    var(--bleu);
+  color: var(--email);
+  font-family: var(--plaque);
+  font-weight: 600;
+  text-transform: uppercase;
+  border: 5px solid var(--vert);
+  border-radius: 10px;
+  box-shadow:
+    inset 0 0 0 3px var(--bleu),
+    inset 0 0 0 5px var(--email),
+    0 1px 0 rgba(0,0,0,.25),
+    0 10px 24px -14px rgba(10, 25, 60, .7);
+}
+
+/* Les deux vis */
+.plaque--hero::before,
+.plaque--hero::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  width: 14px; height: 14px;
+  margin-top: -7px;
+  border-radius: 50%;
+  background:
+    linear-gradient(45deg, transparent 44%, #7c8597 44% 56%, transparent 56%),
+    radial-gradient(circle at 35% 30%, #f3f5f8, #b8bfcc 60%, #8a93a5);
+  box-shadow: 0 1px 1px rgba(0,0,0,.35);
+}
+.plaque--hero::before { left: 18px; }
+.plaque--hero::after { right: 18px; }
+
+/* ——— En-tête ——— */
+
+.hero {
+  padding: clamp(2.5rem, 8vw, 5.5rem) 1rem 1.5rem;
+  text-align: center;
+}
+
+.plaque--hero {
+  width: min(100%, 46rem);
+  padding: 1.1rem 3.5rem 1.4rem;
+  line-height: 1;
+  transform-origin: 50% 0;
+}
+.plaque__arrt {
+  font-size: clamp(.95rem, 2.6vw, 1.25rem);
+  letter-spacing: .04em;
+  font-weight: 500;
+  margin-bottom: .55rem;
+}
+.plaque__arrt sup { font-size: .62em; vertical-align: .55em; text-transform: lowercase; }
+.plaque__type {
+  font-size: clamp(1.05rem, 3.4vw, 1.6rem);
+  font-weight: 500;
+  letter-spacing: .03em;
+}
+.plaque__nom {
+  font-size: clamp(2.3rem, 9.5vw, 5.3rem);
+  font-weight: 700;
+  letter-spacing: .01em;
+  line-height: .95;
+  margin-top: .2rem;
+}
+
+.devise {
+  font-style: italic;
+  font-size: clamp(1.1rem, 2.6vw, 1.35rem);
+  max-width: 34ch;
+  margin: 1.6rem auto .4rem;
+  text-wrap: balance;
+}
+.compte { margin: 0; color: var(--gris); font-size: 1rem; }
+
+/* Pose de la plaque : un seul moment orchestré au chargement */
+@media (prefers-reduced-motion: no-preference) {
+  .plaque--hero { animation: pose 1.05s cubic-bezier(.2, .9, .25, 1.15) both; }
+  .plaque--hero::before, .plaque--hero::after { animation: vis .7s .85s ease-out both; }
+  .devise { animation: apparait .6s 1.05s ease-out both; }
+  .compte { animation: apparait .6s 1.2s ease-out both; }
+}
+@keyframes pose {
+  0% { transform: translateY(-40px) rotate(-4deg); opacity: 0; }
+  55% { transform: translateY(4px) rotate(1.4deg); opacity: 1; }
+  78% { transform: translateY(0) rotate(-.5deg); }
+  100% { transform: none; }
+}
+@keyframes vis {
+  from { transform: rotate(-270deg) scale(.4); opacity: 0; }
+  to { transform: none; opacity: 1; }
+}
+@keyframes apparait { from { opacity: 0; } to { opacity: 1; } }
+
+/* ——— Mot du jour ——— */
+
+.motdujour {
+  max-width: calc(var(--mesure) + 4rem);
+  margin: 1.5rem auto 0;
+  padding: 0 1rem;
+}
+.motdujour h2 {
+  font-size: 1rem;
+  font-weight: 400;
+  font-style: italic;
+  color: var(--gris);
+  margin: 0 0 .4rem;
+}
+.motdujour__corps {
+  background: var(--surface);
+  border-left: 4px solid var(--trait);
+  padding: 1.1rem 1.4rem 1.2rem;
+  border-radius: 0 8px 8px 0;
+}
+.motdujour__corps .entree { margin: 0; padding: 0; }
+
+/* ——— Barre collante ——— */
+
+.barre {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  margin-top: 2rem;
+  padding: .75rem 1rem .6rem;
+  background: color-mix(in srgb, var(--papier) 92%, transparent);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--filet);
+}
+.barre__outils {
+  max-width: calc(var(--mesure) + 4rem);
+  margin: 0 auto;
+  display: flex;
+  gap: .5rem;
+  flex-wrap: wrap;
+}
+.recherche { flex: 1 1 16rem; }
+.recherche input {
+  width: 100%;
+  font: inherit;
+  font-size: 1rem;
+  color: var(--encre);
+  background: var(--surface);
+  border: 1px solid var(--filet);
+  border-radius: 999px;
+  padding: .55rem 1.1rem;
+}
+.recherche input::placeholder { color: var(--gris); font-style: italic; }
+
+.bouton {
+  font-family: var(--plaque);
+  font-weight: 600;
+  font-size: 1.05rem;
+  letter-spacing: .02em;
+  color: #fff;
+  background: var(--bleu);
+  border: 2px solid var(--vert);
+  box-shadow: inset 0 0 0 1px rgba(255,255,255,.7);
+  border-radius: 7px;
+  padding: .4rem 1rem;
+  cursor: pointer;
+  transition: transform .15s ease;
+}
+.bouton:active { transform: translateY(1px); }
+.bouton--discret {
+  background: transparent;
+  color: var(--encre);
+  border-color: var(--filet);
+  box-shadow: none;
+}
+
+.alphabet {
+  list-style: none;
+  margin: .65rem auto 0;
+  padding: 0;
+  max-width: calc(var(--mesure) + 4rem);
+  display: flex;
+  flex-wrap: wrap;
+  gap: .3rem;
+}
+.alphabet a, .alphabet span {
+  display: grid;
+  place-items: center;
+  width: 1.9rem; height: 1.9rem;
+  font-family: var(--plaque);
+  font-weight: 700;
+  font-size: 1.05rem;
+  text-decoration: none;
+  border-radius: 5px;
+}
+.alphabet a {
+  color: #fff;
+  background: var(--bleu);
+  border: 2px solid var(--vert);
+  box-shadow: inset 0 0 0 1px rgba(255,255,255,.75);
+}
+.alphabet a:hover { background: var(--bleu-profond); color: #fff; }
+.alphabet a[aria-current="true"] { background: var(--rouge); border-color: var(--rouge); }
+.alphabet span { color: var(--gris); border: 1px dashed var(--filet); opacity: .7; }
+
+/* ——— Glossaire ——— */
+
+.glossaire {
+  max-width: calc(var(--mesure) + 4rem);
+  margin: 0 auto;
+  padding: 1rem 1rem 4rem;
+}
+.glossaire:focus { outline: none; }
+
+.lettre { margin-top: 3.2rem; }
+.lettre__tete {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin: 0 0 1.4rem;
+}
+.lettre__plaque {
+  width: 3.6rem; height: 3.6rem;
+  font-size: 2.3rem;
+  font-weight: 700;
+  border-width: 4px;
+}
+.lettre__compte { color: var(--gris); font-style: italic; font-size: 1rem; }
+
+.entree {
+  position: relative;
+  max-width: var(--mesure);
+  margin: 0 0 1.6rem;
+  padding: .2rem 0 .2rem;
+}
+.entree__terme {
+  display: inline;
+  font-size: 1.32rem;
+  font-weight: 600;
+  line-height: 1.3;
+  margin: 0;
+}
+.entree__terme a { text-decoration: none; }
+.entree__terme a:hover { text-decoration: underline; }
+.entree__cat { font-style: italic; color: var(--gris); margin-left: .35rem; white-space: nowrap; }
+.entree__def { margin: .25rem 0 0; }
+.entree__exemple {
+  margin: .5rem 0 0 1.2rem;
+  font-style: italic;
+  color: var(--gris);
+}
+.entree__note { margin: .3rem 0 0; font-size: 1rem; color: var(--gris); }
+.voir { font-style: italic; }
+.voir a { color: var(--rouge); }
+
+/* Mise en lumière d’un mot (hasard, renvoi, lien direct) : un ruban tricolore passe */
+.entree.eclaire::before {
+  content: "";
+  position: absolute;
+  inset: -.4rem -.8rem;
+  border-radius: 8px;
+  background: linear-gradient(90deg,
+    color-mix(in srgb, var(--bleu) 22%, transparent) 0 33.3%,
+    color-mix(in srgb, #ffffff 30%, transparent) 33.3% 66.6%,
+    color-mix(in srgb, var(--rouge) 20%, transparent) 66.6% 100%);
+  z-index: -1;
+  transform-origin: left;
+  animation: ruban 2.4s ease-out both;
+}
+@keyframes ruban {
+  0% { transform: scaleX(0); opacity: 1; }
+  25% { transform: scaleX(1); opacity: 1; }
+  100% { transform: scaleX(1); opacity: 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .entree.eclaire::before { animation: none; opacity: .9; transform: none; }
+}
+
+mark { background: color-mix(in srgb, var(--bleu) 18%, transparent); color: inherit; border-radius: 2px; padding: 0 .05em; }
+
+.etat { color: var(--gris); font-style: italic; margin-top: 2rem; }
+.etat a { color: var(--rouge); }
+
+/* ——— Le « Non. » ——— */
+
+.non {
+  position: fixed;
+  left: 50%;
+  bottom: 1.5rem;
+  transform: translate(-50%, 160%);
+  z-index: 40;
+  pointer-events: none;
+  text-align: center;
+  transition: transform .35s cubic-bezier(.2, .9, .3, 1.2);
+}
+.non.visible { transform: translate(-50%, 0); }
+.non .plaque { padding: .6rem 1.6rem .7rem; text-transform: none; }
+.non strong { font-size: 2.2rem; line-height: 1; font-weight: 700; }
+.non small { font-family: var(--serif); font-size: .95rem; font-weight: 400; margin-top: .25rem; }
+
+@media (prefers-reduced-motion: no-preference) {
+  .secoue { animation: secoue .5s ease-in-out; }
+}
+@keyframes secoue {
+  0%, 100% { transform: none; }
+  20% { transform: translateX(-6px) rotate(-2deg); }
+  40% { transform: translateX(6px) rotate(2deg); }
+  60% { transform: translateX(-4px) rotate(-1deg); }
+  80% { transform: translateX(3px); }
+}
+
+/* ——— Pied ——— */
+
+.pied {
+  border-top: 1px solid var(--filet);
+  padding: 2rem 1rem 3rem;
+  text-align: center;
+  color: var(--gris);
+  font-size: 1rem;
+}
+.pied p { max-width: 52ch; margin: .4rem auto; }
+
+@media (max-width: 560px) {
+  body { font-size: 1.06rem; }
+  .plaque--hero { padding: .9rem 2.4rem 1.1rem; }
+  .plaque--hero::before { left: 10px; }
+  .plaque--hero::after { right: 10px; }
+  .alphabet a, .alphabet span { width: 1.7rem; height: 1.7rem; font-size: .95rem; }
+  .entree__cat { white-space: normal; }
+}

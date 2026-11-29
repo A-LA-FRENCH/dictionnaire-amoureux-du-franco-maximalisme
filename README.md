@@ -5,6 +5,8 @@ Dépôt de code du "Dictionnaire amoureux du franco maximalisme technologique"
 
 > *Le numérique est une idée française, temporairement exploitée par d'autres.*
 
+**Lire le dictionnaire en ligne : [a-la-french.github.io/dictionnaire-amoureux-du-franco-maximalisme](https://a-la-french.github.io/dictionnaire-amoureux-du-franco-maximalisme/)**
+
 Bienvenue dans le dépôt officiel, souverain et parfaitement objectif du **Dictionnaire amoureux du Franco-maximalisme** (ou Frenchmaxxisme).
 
 Le Franco-maximalisme consiste à pousser l'art de vivre à la française jusqu'à son point d'incandescence. On y optimise la cuisson de sa baguette, l'affinage de son camembert, la pétillance de son champagne, la consommation éléctrique de son GPU plutôt que son sommeil, on y défend le déjeuner de deux heures comme un droit fondamental universel inaliènable, et l'on y rappelle à chaque occasion que l'ordinateur, la carte à puce et la descente de gradient sont des affaires françaises.
