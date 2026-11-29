@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dictionnaire amoureux du Franco-maximalisme</title>
+  <meta name="description" content="Le dictionnaire partial, injuste et de mauvaise foi de l’art de vivre et du numérique à la française.">
+  <meta name="theme-color" content="#1f3c73">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect x='3' y='3' width='58' height='58' rx='9' fill='%232f6b52'/%3E%3Crect x='8' y='8' width='48' height='48' rx='5' fill='%23fff'/%3E%3Crect x='10' y='10' width='44' height='44' rx='4' fill='%231f3c73'/%3E%3Ctext x='32' y='45' font-family='Arial' font-weight='700' font-size='34' text-anchor='middle' fill='%23fff'%3EF%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Spectral:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <a class="skip" href="#glossaire">Aller au glossaire</a>
+
+  <header class="hero">
+    <div class="plaque plaque--hero" role="img" aria-label="Plaque de rue : 1er arrondissement, Dictionnaire amoureux du Franco-maximalisme">
+      <span class="plaque__arrt">1<sup>er</sup> ARR<sup>t</sup></span>
+      <span class="plaque__type">Dictionnaire amoureux du</span>
+      <span class="plaque__nom">Franco-maximalisme</span>
+    </div>
+    <p class="devise">Le numérique est une idée française, temporairement exploitée par d’autres.</p>
+    <p class="compte" id="compte">Chargement des mots…</p>
+  </header>
+
+  <section class="motdujour" id="motdujour" aria-labelledby="motdujour-titre" hidden>
+    <h2 id="motdujour-titre">Le mot du jour</h2>
+    <div class="motdujour__corps" id="motdujour-corps"></div>
+  </section>
+
+  <nav class="barre" aria-label="Lettres et recherche">
+    <div class="barre__outils">
+      <label class="recherche">
+        <span class="visually-hidden">Chercher un mot</span>
+        <input type="search" id="recherche" placeholder="Chercher un mot, une idée, une mauvaise foi…" autocomplete="off">
+      </label>
+      <button type="button" class="bouton" id="hasard">Au hasard</button>
+      <button type="button" class="bouton bouton--discret" id="english" aria-describedby="non">English</button>
+    </div>
+    <ol class="alphabet" id="alphabet"></ol>
+  </nav>
+
+  <main id="glossaire" class="glossaire" tabindex="-1">
+    <p class="etat" id="etat" role="status"></p>
+  </main>
+
+  <footer class="pied">
+    <p>Ce dictionnaire est amoureux, donc partial, injuste et de mauvaise foi. Les faits sont exacts ; seules les conclusions sont de mauvaise foi.</p>
+    <p>
+      <a href="https://github.com/A-LA-FRENCH/dictionnaire-amoureux-du-franco-maximalisme">Proposer un mot sur GitHub</a>
+      <span aria-hidden="true">·</span>
+      <a href="https://github.com/A-LA-FRENCH/dictionnaire-amoureux-du-franco-maximalisme/blob/main/LICENSE.md">Licence ALF à la French</a>
+    </p>
+  </footer>
+
+  <div class="non" id="non" role="status" aria-live="polite"></div>
+
+  <script src="assets/app.js" defer></script>
+</body>
+</html>
