@@ -22,8 +22,6 @@
 
 Exemple d’usage : « Ton projet “digital”, Jean-Louis, tu peux te le carrer dans le… »
 
-**Données ouvertes** (loc.) — Données dont la licence autorise les usagers à y accéder et s'en servir sans restriction et sans condition, néanmoins un concours entre les principaux fournisseur de données ouvertes existe pour délivrer le contenu avec le pire formatage possible et dans un standard de fichier bien souvent propriétaire.
-
 **Discussion de groupe** (loc.) — Lieu où l’on organise un dîner pendant trois semaines, avec quarante messages et deux sondages, pour finalement l’annuler.
 
 **Disruption** (n. f.) — Mot que le franco-maximaliste prononce en grimaçant. Chez nous, cela s’appelle une révolution, et nous l’avons déjà faite, avec de meilleurs costumes.
@@ -31,6 +29,8 @@ Exemple d’usage : « Ton projet “digital”, Jean-Louis, tu peux te le carre
 **Distillation** (n. f.) — Transfert du savoir d’un grand modèle vers un petit. La France distille depuis des siècles : cognac, armagnac, calvados. Le modèle distillé doit vieillir en fût de chêne.
 
 **Divulgâcher** (v. tr.) — Gâcher la fin d’une série en la divulguant, mot-valise venu du Québec. Le seul néologisme dont la perfection console d’avoir appris le meurtre du héros.
+
+**Données ouvertes** (loc.) — Données dont la licence autorise les usagers à y accéder et s'en servir sans restriction et sans condition, néanmoins un concours entre les principaux fournisseur de données ouvertes existe pour délivrer le contenu avec le pire formatage possible et dans un standard de fichier bien souvent propriétaire.
 
 **Données synthétiques** (loc.) — Données fabriquées par une IA pour en entraîner une autre. Comme un vin assemblé : acceptable, à condition de ne pas le dire.
 
