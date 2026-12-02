@@ -30,6 +30,8 @@ Exemple d’usage : « Ton projet “digital”, Jean-Louis, tu peux te le carre
 
 **Divulgâcher** (v. tr.) — Gâcher la fin d’une série en la divulguant, mot-valise venu du Québec. Le seul néologisme dont la perfection console d’avoir appris le meurtre du héros.
 
+**Données ouvertes** (loc.) — Données dont la licence autorise les usagers à y accéder et s'en servir sans restriction et sans condition, néanmoins un concours entre les principaux fournisseur de données ouvertes existe pour délivrer le contenu avec le pire formatage possible et dans un standard de fichier bien souvent propriétaire.
+
 **Données synthétiques** (loc.) — Données fabriquées par une IA pour en entraîner une autre. Comme un vin assemblé : acceptable, à condition de ne pas le dire.
 
 **Double authentification** (loc.) — Vérification en deux étapes. Comme exiger une pièce d’identité puis le nom de jeune fille de la grand-mère : enfin un dispositif digne de l’administration française.
