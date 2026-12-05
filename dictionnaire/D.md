@@ -16,6 +16,8 @@
 
 **Descente de gradient** (loc.) — Méthode d’optimisation au cœur de tout l’apprentissage profond, décrite par Augustin-Louis Cauchy en 1847. Toute l’IA moderne descend donc, littéralement, d’un mathématicien français.
 
+**Dialogueur** (n. m.) - Logiciel spécialisé dans le dialogue en langage naturel avec un humain, qui est capable notamment de répondre à des questions telles que « Pourquoi ça marche pas ? » avant de transférer la conversation à un opérateur tiers, souvent aussi humain.
+
 **Diffusion en continu** (loc.) — Le « streaming ». Quatre mots au lieu d’un, car la précision a un prix et le franco-maximaliste le paie volontiers.
 
 **DIGITAL** (adj.) — Terme barbare utilisé par les analphabètes de la technologie pour désigner le « numérique », alors qu’il fait techniquement référence aux doigts.
