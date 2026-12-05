@@ -2,6 +2,8 @@
 
 **IA générative** (loc.) — Machine qui produit textes, images et musiques. Elle crée sans relâche, mais n’aura jamais de vrai style tant qu’elle n’aura pas fumé sur un balcon en regardant la pluie.
 
+**Impôt** (n. m.) — Prélèvement que le monde entier nous envie sans oser l’avouer. La TVA, conçue en 1954 par un haut fonctionnaire français, est aujourd’hui perçue dans la plupart des pays du monde. Là où Napoléon a échoué par les armes, un inspecteur des finances a réussi avec un taux. *Voir aussi* RÂLER.
+
 **Impression 3D** (loc.) — Un brevet français de fabrication par stéréolithographie a été déposé en juillet 1984 par Alain Le Méhauté, Olivier de Witte et Jean-Claude André, trois semaines avant celui de l’Américain Chuck Hull. Trois semaines d’avance, et l’histoire retient l’Américain : le franco-maximaliste ne s’en remet toujours pas.
 
 **Imprimante** (n. f.) — Machine conçue pour éprouver la patience humaine. Gutenberg a mené ses premiers travaux à Strasbourg : l’imprimerie est donc alsacienne, et peu importe ce que disent les historiens et les frontières de l’époque.

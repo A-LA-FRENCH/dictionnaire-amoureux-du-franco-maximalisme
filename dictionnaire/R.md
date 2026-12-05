@@ -24,6 +24,8 @@ Exemple d’usage : « Je râle si je veux, c’est mon droit constitutionnel. �
 
 **Réseau social** (loc.) — Salon littéraire du XVIIIe siècle, mais sans Madame du Deffand, sans esprit et avec des publicités. Une régression, en somme.
 
+**Résistance** (n. f.) — Composant qui s’oppose au passage du courant électrique. Le franco-maximaliste en fait un mode de vie : il résiste aux anglicismes, aux cadriciels américains et aux mises à jour, avec un mot qui a déjà sauvé le pays une fois et s’apprête à recommencer. *Voir aussi* Mise à jour.
+
 **Retour** (n. m.) — Le « feedback ». Le franco-maximaliste n’en donne jamais de positif sans un « mais » soigneusement placé à la fin.
 
 **Rétropropagation** (n. f.) — Algorithme qui corrige les erreurs du réseau en remontant ses couches. Yann LeCun en proposait une variante dès le milieu des années 1980 : le franco-maximaliste en conclut que le reste n’est que commentaire.

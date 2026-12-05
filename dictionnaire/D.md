@@ -24,6 +24,8 @@ Exemple d’usage : « Ton projet “digital”, Jean-Louis, tu peux te le carre
 
 **Discussion de groupe** (loc.) — Lieu où l’on organise un dîner pendant trois semaines, avec quarante messages et deux sondages, pour finalement l’annuler.
 
+**Disquette** (n. f.) — Support de stockage disparu, dont l’icône sert pourtant encore à dire « Enregistrer » dans presque tous les logiciels. La Bastille aussi fut démolie dès 1789, et ses pierres revendues en souvenirs : le franco-maximaliste le sait depuis toujours, ce qu’on détruit finit en patrimoine. *Voir aussi* Sauvegarde.
+
 **Disruption** (n. f.) — Mot que le franco-maximaliste prononce en grimaçant. Chez nous, cela s’appelle une révolution, et nous l’avons déjà faite, avec de meilleurs costumes.
 
 **Distillation** (n. f.) — Transfert du savoir d’un grand modèle vers un petit. La France distille depuis des siècles : cognac, armagnac, calvados. Le modèle distillé doit vieillir en fût de chêne.
